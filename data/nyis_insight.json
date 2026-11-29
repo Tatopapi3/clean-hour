@@ -1,28 +1,28 @@
 {
   "region": "NYIS",
-  "analyzed_at": "2026-11-29T17:37:36.728952Z",
+  "analyzed_at": "2026-11-29T23:53:49.950850Z",
   "days_analyzed": 14,
   "verdict": "skip",
   "verdict_label": "Skip it",
-  "verdict_reason": "Your grid only swings 6.6% daily \u2014 timing barely matters here. Your grid is already relatively flat.",
-  "daily_swing_pct": 6.6,
+  "verdict_reason": "Your grid only swings 6.9% daily \u2014 timing barely matters here. Your grid is already relatively flat.",
+  "daily_swing_pct": 6.9,
   "cleanest_hour": 18,
-  "dirtiest_hour": 21,
+  "dirtiest_hour": 23,
   "cleanest_window": "6pm\u20139pm",
-  "dirtiest_window": "9pm\u201312am",
-  "min_intensity": 222.0,
-  "max_intensity": 237.7,
-  "pct_saved": 6.6,
-  "kg_saved_yr": 117.6,
-  "current_hour": 17,
-  "current_intensity": 222.8,
-  "signal": "use_now",
-  "signal_label": "Good time to use power",
-  "current_marginal_intensity": 165.7,
+  "dirtiest_window": "11pm\u20132am",
+  "min_intensity": 220.6,
+  "max_intensity": 236.9,
+  "pct_saved": 6.9,
+  "kg_saved_yr": 122.1,
+  "current_hour": 23,
+  "current_intensity": 236.9,
+  "signal": "wait",
+  "signal_label": "Wait if you can",
+  "current_marginal_intensity": 222.8,
   "next_clean_window": {
-    "hour": 18,
-    "avg_intensity": 222.0,
-    "in_hours": 1
+    "hour": 7,
+    "avg_intensity": 225.0,
+    "in_hours": 8
   },
   "marginal_avg": [
     {
@@ -99,27 +99,27 @@
     },
     {
       "hour": 18,
-      "marginal_intensity": 155.8
+      "marginal_intensity": 143.2
     },
     {
       "hour": 19,
-      "marginal_intensity": 215.7
+      "marginal_intensity": 207.4
     },
     {
       "hour": 20,
-      "marginal_intensity": 299.6
+      "marginal_intensity": 300.8
     },
     {
       "hour": 21,
-      "marginal_intensity": 311.4
+      "marginal_intensity": 310.6
     },
     {
       "hour": 22,
-      "marginal_intensity": 224.0
+      "marginal_intensity": 226.1
     },
     {
       "hour": 23,
-      "marginal_intensity": 221.4
+      "marginal_intensity": 222.8
     }
   ],
   "marginal_note": "Proxy method: weights fuels by their share of each hour's generation increase, not total mix. Approximates which source served incremental demand. Not a substitute for a true dispatch-order marginal model like WattTime's MOER.",
@@ -187,7 +187,7 @@
       },
       {
         "hour": 15,
-        "quadrant": "clean_but_pricey"
+        "quadrant": "mixed"
       },
       {
         "hour": 16,
@@ -207,7 +207,7 @@
       },
       {
         "hour": 20,
-        "quadrant": "mixed"
+        "quadrant": "clean_but_pricey"
       },
       {
         "hour": 21,
@@ -302,27 +302,27 @@
     },
     {
       "hour": 17,
-      "carbon_intensity": 222.8
+      "carbon_intensity": 221.9
     },
     {
       "hour": 18,
-      "carbon_intensity": 222.0
+      "carbon_intensity": 220.6
     },
     {
       "hour": 19,
-      "carbon_intensity": 223.4
+      "carbon_intensity": 221.9
     },
     {
       "hour": 20,
-      "carbon_intensity": 228.8
+      "carbon_intensity": 227.5
     },
     {
       "hour": 21,
-      "carbon_intensity": 237.7
+      "carbon_intensity": 236.8
     },
     {
       "hour": 22,
-      "carbon_intensity": 237.0
+      "carbon_intensity": 236.3
     },
     {
       "hour": 23,
