@@ -1,28 +1,28 @@
 {
   "region": "TEX",
-  "analyzed_at": "2026-12-06T13:04:04.112692Z",
+  "analyzed_at": "2026-12-06T21:17:42.083550Z",
   "days_analyzed": 14,
   "verdict": "worth_it",
   "verdict_label": "Worth it",
-  "verdict_reason": "Your grid swings 42.1% daily \u2014 charging at the cleanest hour instead of the dirtiest cuts roughly 34% of your charging emissions.",
-  "daily_swing_pct": 42.1,
-  "cleanest_hour": 20,
+  "verdict_reason": "Your grid swings 41.9% daily \u2014 charging at the cleanest hour instead of the dirtiest cuts roughly 34% of your charging emissions.",
+  "daily_swing_pct": 41.9,
+  "cleanest_hour": 21,
   "dirtiest_hour": 1,
-  "cleanest_window": "8pm\u201311pm",
+  "cleanest_window": "9pm\u201312am",
   "dirtiest_window": "1am\u20134am",
-  "min_intensity": 205.4,
+  "min_intensity": 205.8,
   "max_intensity": 354.5,
-  "pct_saved": 42.1,
-  "kg_saved_yr": 1116.5,
-  "current_hour": 13,
-  "current_intensity": 338.7,
-  "signal": "wait",
-  "signal_label": "Wait if you can",
-  "current_marginal_intensity": 154.5,
+  "pct_saved": 41.9,
+  "kg_saved_yr": 1113.5,
+  "current_hour": 21,
+  "current_intensity": 205.8,
+  "signal": "use_now",
+  "signal_label": "Good time to use power",
+  "current_marginal_intensity": 147.6,
   "next_clean_window": {
-    "hour": 15,
-    "avg_intensity": 265.7,
-    "in_hours": 2
+    "hour": 22,
+    "avg_intensity": 217.8,
+    "in_hours": 1
   },
   "marginal_avg": [
     {
@@ -79,15 +79,15 @@
     },
     {
       "hour": 13,
-      "marginal_intensity": 154.5
+      "marginal_intensity": 153.0
     },
     {
       "hour": 14,
-      "marginal_intensity": 110.6
+      "marginal_intensity": 115.4
     },
     {
       "hour": 15,
-      "marginal_intensity": 54.0
+      "marginal_intensity": 54.5
     },
     {
       "hour": 16,
@@ -95,23 +95,23 @@
     },
     {
       "hour": 17,
-      "marginal_intensity": 106.2
+      "marginal_intensity": 108.3
     },
     {
       "hour": 18,
-      "marginal_intensity": 51.2
+      "marginal_intensity": 44.6
     },
     {
       "hour": 19,
-      "marginal_intensity": 129.9
+      "marginal_intensity": 125.3
     },
     {
       "hour": 20,
-      "marginal_intensity": 126.8
+      "marginal_intensity": 118.7
     },
     {
       "hour": 21,
-      "marginal_intensity": 152.9
+      "marginal_intensity": 147.6
     },
     {
       "hour": 22,
@@ -281,39 +281,39 @@
     },
     {
       "hour": 12,
-      "carbon_intensity": 337.3
+      "carbon_intensity": 343.3
     },
     {
       "hour": 13,
-      "carbon_intensity": 338.7
+      "carbon_intensity": 344.4
     },
     {
       "hour": 14,
-      "carbon_intensity": 329.8
+      "carbon_intensity": 335.6
     },
     {
       "hour": 15,
-      "carbon_intensity": 265.7
+      "carbon_intensity": 271.3
     },
     {
       "hour": 16,
-      "carbon_intensity": 227.7
+      "carbon_intensity": 232.0
     },
     {
       "hour": 17,
-      "carbon_intensity": 219.7
+      "carbon_intensity": 223.5
     },
     {
       "hour": 18,
-      "carbon_intensity": 212.5
+      "carbon_intensity": 215.2
     },
     {
       "hour": 19,
-      "carbon_intensity": 209.0
+      "carbon_intensity": 210.5
     },
     {
       "hour": 20,
-      "carbon_intensity": 205.4
+      "carbon_intensity": 206.2
     },
     {
       "hour": 21,
