@@ -9,21 +9,11 @@
 
 import { readFileSync } from "fs";
 import { join } from "path";
+import { DEFAULT_ZONE, TtlCache, ZONE_TO_EIA, parseCoords, parseZone } from "../lib/gridInput.mjs";
 
 const EM = "https://api.electricitymap.org/v3/carbon-intensity";
 const TTL_MS = 10 * 60 * 1000; // 10 minutes, matches CDN s-maxage
-const cache = new Map(); // zone -> { data, expiresAt }
-
-function cacheGet(key) {
-  const entry = cache.get(key);
-  if (entry && entry.expiresAt > Date.now()) return entry.data;
-  cache.delete(key);
-  return null;
-}
-
-function cacheSet(key, data) {
-  cache.set(key, { data, expiresAt: Date.now() + TTL_MS });
-}
+const cache = new TtlCache(TTL_MS, 100);
 
 function hourLabel(h) {
   const ap = h < 12 ? "am" : "pm";
@@ -38,18 +28,6 @@ async function em(path, params, token) {
   if (!r.ok) throw new Error(`${path} ${r.status}`);
   return r.json();
 }
-
-// Maps Electricity Maps zone codes → EIA respondent codes (must match fetch_data.py --region)
-const ZONE_TO_EIA = {
-  "US-CAL-CISO": "cal",
-  "US-TEX-ERCO": "tex",
-  "US-NY-NYIS":  "nyis",
-  // "US-MIDA-PJM": "mida",  // PJM dropped — no API access planned
-  "US-MIDW-MISO":"midw",
-  "US-NW-PACW":  "nw",
-  "US-SE-SERC":  "se",
-  "US-SW-PNM":   "sw",
-};
 
 // Rough geographic bounding boxes → EIA region (for lat/lon fallback when no zone given)
 function latLonToRegion(lat, lon) {
@@ -102,7 +80,14 @@ function eiaFallback(zone, lat, lon) {
 
 export default async function handler(req, res) {
   const token = process.env.ELECTRICITYMAPS_TOKEN;
-  const { zone, lat, lon } = req.query;
+  let zone, lat, lon;
+  try {
+    zone = parseZone(req.query.zone);
+    const coords = parseCoords(req.query.lat, req.query.lon);
+    if (coords) ({ lat, lon } = coords);
+  } catch (e) {
+    return res.status(400).json({ error: e.message });
+  }
 
   if (!token) {
     try {
@@ -113,8 +98,8 @@ export default async function handler(req, res) {
     }
   }
 
-  const cacheKey = lat && lon ? `${lat},${lon}` : (zone || "US-CAL-CISO");
-  const cached = cacheGet(cacheKey);
+  const cacheKey = lat && lon ? `${lat},${lon}` : (zone || DEFAULT_ZONE);
+  const cached = cache.get(cacheKey);
   if (cached) {
     res.setHeader("Cache-Control", "s-maxage=600, stale-while-revalidate");
     return res.status(200).json(cached);
@@ -162,7 +147,7 @@ export default async function handler(req, res) {
     } catch (e) { /* forecast optional */ }
 
     const result = { zone: resolvedZone, current, hourly, swing, gridfit, cleanest };
-    cacheSet(cacheKey, result);
+    cache.set(cacheKey, result);
     res.setHeader("Cache-Control", "s-maxage=600, stale-while-revalidate");
     res.status(200).json(result);
   } catch (e) {

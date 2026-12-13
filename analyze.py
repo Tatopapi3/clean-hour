@@ -174,7 +174,7 @@ def compute_combined_verdict(avg_intensity, avg_price):
 
 def compute_verdict(avg_intensity):
     if not avg_intensity:
-        return "unknown", 0, "Insufficient data"
+        return "unknown", 0, "Unknown", "Insufficient data"
 
     max_intensity = max(avg_intensity.values())
     min_intensity = min(avg_intensity.values())

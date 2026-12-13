@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/**"   # the hourly data bot commits here; nothing to test
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: API tests (input validation, cache, fallback routing)
+        run: node --test tests/grid.test.mjs
+      - name: Analysis tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
