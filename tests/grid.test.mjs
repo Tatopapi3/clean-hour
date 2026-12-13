@@ -1,7 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import handler from "../api/grid.js";
-import { TtlCache, parseCoords, parseZone } from "../lib/gridInput.mjs";
+import handler, { TtlCache, parseCoords, parseZone } from "../api/grid.js";
 
 function call(query) {
   const headers = {};
