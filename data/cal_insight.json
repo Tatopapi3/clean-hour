@@ -1,6 +1,6 @@
 {
   "region": "CAL",
-  "analyzed_at": "2026-12-17T14:12:20.313261Z",
+  "analyzed_at": "2026-12-17T19:40:07.221828Z",
   "days_analyzed": 14,
   "verdict": "worth_it",
   "verdict_label": "Worth it",
@@ -11,18 +11,18 @@
   "cleanest_window": "9pm\u201312am",
   "dirtiest_window": "3pm\u20136pm",
   "min_intensity": 136.2,
-  "max_intensity": 274.6,
+  "max_intensity": 274.5,
   "pct_saved": 50.4,
-  "kg_saved_yr": 1036.3,
-  "current_hour": 14,
-  "current_intensity": 272.2,
-  "signal": "wait",
-  "signal_label": "Wait if you can",
-  "current_marginal_intensity": 269.6,
+  "kg_saved_yr": 1035.6,
+  "current_hour": 19,
+  "current_intensity": 140.9,
+  "signal": "use_now",
+  "signal_label": "Good time to use power",
+  "current_marginal_intensity": 75.7,
   "next_clean_window": {
-    "hour": 16,
-    "avg_intensity": 234.8,
-    "in_hours": 2
+    "hour": 20,
+    "avg_intensity": 138.5,
+    "in_hours": 1
   },
   "marginal_avg": [
     {
@@ -87,23 +87,23 @@
     },
     {
       "hour": 15,
-      "marginal_intensity": 270.2
+      "marginal_intensity": 270.9
     },
     {
       "hour": 16,
-      "marginal_intensity": 65.4
+      "marginal_intensity": 66.3
     },
     {
       "hour": 17,
-      "marginal_intensity": 54.0
+      "marginal_intensity": 52.1
     },
     {
       "hour": 18,
-      "marginal_intensity": 52.5
+      "marginal_intensity": 51.4
     },
     {
       "hour": 19,
-      "marginal_intensity": 73.1
+      "marginal_intensity": 75.7
     },
     {
       "hour": 20,
@@ -290,23 +290,23 @@
     },
     {
       "hour": 14,
-      "carbon_intensity": 272.2
+      "carbon_intensity": 271.9
     },
     {
       "hour": 15,
-      "carbon_intensity": 274.6
+      "carbon_intensity": 274.5
     },
     {
       "hour": 16,
-      "carbon_intensity": 234.8
+      "carbon_intensity": 233.9
     },
     {
       "hour": 17,
-      "carbon_intensity": 163.7
+      "carbon_intensity": 159.3
     },
     {
       "hour": 18,
-      "carbon_intensity": 146.1
+      "carbon_intensity": 141.2
     },
     {
       "hour": 19,

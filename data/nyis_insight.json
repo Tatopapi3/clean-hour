@@ -1,6 +1,6 @@
 {
   "region": "NYIS",
-  "analyzed_at": "2026-12-17T14:12:20.388974Z",
+  "analyzed_at": "2026-12-17T19:40:07.290780Z",
   "days_analyzed": 14,
   "verdict": "skip",
   "verdict_label": "Skip it",
@@ -14,15 +14,15 @@
   "max_intensity": 231.3,
   "pct_saved": 12.9,
   "kg_saved_yr": 223.9,
-  "current_hour": 14,
-  "current_intensity": 225.9,
-  "signal": "wait",
-  "signal_label": "Wait if you can",
-  "current_marginal_intensity": 157.9,
+  "current_hour": 19,
+  "current_intensity": 211.0,
+  "signal": "use_now",
+  "signal_label": "Good time to use power",
+  "current_marginal_intensity": 301.5,
   "next_clean_window": {
-    "hour": 16,
-    "avg_intensity": 211.1,
-    "in_hours": 2
+    "hour": 7,
+    "avg_intensity": 207.0,
+    "in_hours": 12
   },
   "marginal_avg": [
     {
@@ -87,23 +87,23 @@
     },
     {
       "hour": 15,
-      "marginal_intensity": 65.7
+      "marginal_intensity": 67.0
     },
     {
       "hour": 16,
-      "marginal_intensity": 67.9
+      "marginal_intensity": 67.7
     },
     {
       "hour": 17,
-      "marginal_intensity": 120.8
+      "marginal_intensity": 129.2
     },
     {
       "hour": 18,
-      "marginal_intensity": 112.1
+      "marginal_intensity": 96.2
     },
     {
       "hour": 19,
-      "marginal_intensity": 280.8
+      "marginal_intensity": 301.5
     },
     {
       "hour": 20,
@@ -290,23 +290,23 @@
     },
     {
       "hour": 14,
-      "carbon_intensity": 225.9
+      "carbon_intensity": 225.7
     },
     {
       "hour": 15,
-      "carbon_intensity": 216.8
+      "carbon_intensity": 217.3
     },
     {
       "hour": 16,
-      "carbon_intensity": 211.1
+      "carbon_intensity": 211.8
     },
     {
       "hour": 17,
-      "carbon_intensity": 208.8
+      "carbon_intensity": 209.9
     },
     {
       "hour": 18,
-      "carbon_intensity": 207.1
+      "carbon_intensity": 207.9
     },
     {
       "hour": 19,
