@@ -1,6 +1,6 @@
 {
   "region": "TEX",
-  "analyzed_at": "2026-12-20T04:18:23.954691Z",
+  "analyzed_at": "2026-12-20T10:43:07.122430Z",
   "days_analyzed": 14,
   "verdict": "worth_it",
   "verdict_label": "Worth it",
@@ -14,15 +14,15 @@
   "max_intensity": 371.8,
   "pct_saved": 42.4,
   "kg_saved_yr": 1180.1,
-  "current_hour": 4,
-  "current_intensity": 356.3,
-  "signal": "wait",
-  "signal_label": "Wait if you can",
-  "current_marginal_intensity": 153.1,
+  "current_hour": 10,
+  "current_intensity": 316.7,
+  "signal": "moderate",
+  "signal_label": "Moderate \u2014 not ideal, not terrible",
+  "current_marginal_intensity": 117.8,
   "next_clean_window": {
     "hour": 15,
     "avg_intensity": 291.6,
-    "in_hours": 11
+    "in_hours": 5
   },
   "marginal_avg": [
     {
@@ -47,27 +47,27 @@
     },
     {
       "hour": 5,
-      "marginal_intensity": 121.6
+      "marginal_intensity": 131.7
     },
     {
       "hour": 6,
-      "marginal_intensity": 141.8
+      "marginal_intensity": 152.7
     },
     {
       "hour": 7,
-      "marginal_intensity": 67.5
+      "marginal_intensity": 64.0
     },
     {
       "hour": 8,
-      "marginal_intensity": 263.7
+      "marginal_intensity": 269.1
     },
     {
       "hour": 9,
-      "marginal_intensity": 113.4
+      "marginal_intensity": 122.0
     },
     {
       "hour": 10,
-      "marginal_intensity": 112.5
+      "marginal_intensity": 117.8
     },
     {
       "hour": 11,
@@ -219,16 +219,16 @@
       },
       {
         "hour": 23,
-        "quadrant": "clean_but_pricey"
+        "quadrant": "mixed"
       }
     ],
     "quadrant_counts": {
-      "mixed": 13,
+      "mixed": 14,
       "cheap_but_dirty": 2,
       "both_worth_it": 2,
-      "clean_but_pricey": 7
+      "clean_but_pricey": 6
     },
-    "divergence_pct": 37.5,
+    "divergence_pct": 33.3,
     "note": "divergence_pct is the share of hours where the cheapest and cleanest times of day point in opposite directions -- i.e. optimizing for cost alone would not have also optimized for carbon."
   },
   "hourly_avg": [
@@ -250,27 +250,27 @@
     },
     {
       "hour": 4,
-      "carbon_intensity": 356.3
+      "carbon_intensity": 358.9
     },
     {
       "hour": 5,
-      "carbon_intensity": 350.2
+      "carbon_intensity": 354.3
     },
     {
       "hour": 6,
-      "carbon_intensity": 331.7
+      "carbon_intensity": 337.2
     },
     {
       "hour": 7,
-      "carbon_intensity": 324.6
+      "carbon_intensity": 329.5
     },
     {
       "hour": 8,
-      "carbon_intensity": 321.5
+      "carbon_intensity": 326.6
     },
     {
       "hour": 9,
-      "carbon_intensity": 317.4
+      "carbon_intensity": 323.5
     },
     {
       "hour": 10,
