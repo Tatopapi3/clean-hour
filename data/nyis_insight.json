@@ -1,33 +1,33 @@
 {
   "region": "NYIS",
-  "analyzed_at": "2026-12-23T19:56:32.775981Z",
+  "analyzed_at": "2026-12-24T00:11:51.360235Z",
   "days_analyzed": 14,
   "verdict": "skip",
   "verdict_label": "Skip it",
-  "verdict_reason": "Your grid only swings 11.9% daily \u2014 timing barely matters here. Your grid is already relatively flat.",
-  "daily_swing_pct": 11.9,
+  "verdict_reason": "Your grid only swings 11.7% daily \u2014 timing barely matters here. Your grid is already relatively flat.",
+  "daily_swing_pct": 11.7,
   "cleanest_hour": 18,
   "dirtiest_hour": 23,
   "cleanest_window": "6pm\u20139pm",
   "dirtiest_window": "11pm\u20132am",
   "min_intensity": 211.8,
-  "max_intensity": 240.4,
-  "pct_saved": 11.9,
-  "kg_saved_yr": 214.2,
-  "current_hour": 19,
-  "current_intensity": 214.9,
-  "signal": "use_now",
-  "signal_label": "Good time to use power",
-  "current_marginal_intensity": 264.7,
+  "max_intensity": 240.0,
+  "pct_saved": 11.7,
+  "kg_saved_yr": 211.2,
+  "current_hour": 0,
+  "current_intensity": 238.8,
+  "signal": "wait",
+  "signal_label": "Wait if you can",
+  "current_marginal_intensity": 54.6,
   "next_clean_window": {
     "hour": 7,
     "avg_intensity": 219.4,
-    "in_hours": 12
+    "in_hours": 7
   },
   "marginal_avg": [
     {
       "hour": 0,
-      "marginal_intensity": 77.3
+      "marginal_intensity": 54.6
     },
     {
       "hour": 1,
@@ -107,19 +107,19 @@
     },
     {
       "hour": 20,
-      "marginal_intensity": 361.6
+      "marginal_intensity": 364.3
     },
     {
       "hour": 21,
-      "marginal_intensity": 323.5
+      "marginal_intensity": 319.0
     },
     {
       "hour": 22,
-      "marginal_intensity": 304.5
+      "marginal_intensity": 307.4
     },
     {
       "hour": 23,
-      "marginal_intensity": 288.9
+      "marginal_intensity": 288.3
     }
   ],
   "marginal_note": "Proxy method: weights fuels by their share of each hour's generation increase, not total mix. Approximates which source served incremental demand. Not a substitute for a true dispatch-order marginal model like WattTime's MOER.",
@@ -310,23 +310,23 @@
     },
     {
       "hour": 19,
-      "carbon_intensity": 214.9
+      "carbon_intensity": 214.2
     },
     {
       "hour": 20,
-      "carbon_intensity": 222.2
+      "carbon_intensity": 221.8
     },
     {
       "hour": 21,
-      "carbon_intensity": 231.8
+      "carbon_intensity": 231.1
     },
     {
       "hour": 22,
-      "carbon_intensity": 238.0
+      "carbon_intensity": 237.5
     },
     {
       "hour": 23,
-      "carbon_intensity": 240.4
+      "carbon_intensity": 240.0
     }
   ]
 }
