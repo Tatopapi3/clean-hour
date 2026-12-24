@@ -1,6 +1,6 @@
 {
   "region": "CAL",
-  "analyzed_at": "2026-12-24T15:36:59.387187Z",
+  "analyzed_at": "2026-12-24T21:13:08.107947Z",
   "days_analyzed": 14,
   "verdict": "worth_it",
   "verdict_label": "Worth it",
@@ -14,14 +14,14 @@
   "max_intensity": 272.4,
   "pct_saved": 52.2,
   "kg_saved_yr": 1065.5,
-  "current_hour": 15,
-  "current_intensity": 270.8,
-  "signal": "wait",
-  "signal_label": "Wait if you can",
-  "current_marginal_intensity": 261.1,
+  "current_hour": 21,
+  "current_intensity": 130.1,
+  "signal": "use_now",
+  "signal_label": "Good time to use power",
+  "current_marginal_intensity": 56.9,
   "next_clean_window": {
-    "hour": 16,
-    "avg_intensity": 236.1,
+    "hour": 22,
+    "avg_intensity": 131.9,
     "in_hours": 1
   },
   "marginal_avg": [
@@ -91,27 +91,27 @@
     },
     {
       "hour": 16,
-      "marginal_intensity": 67.2
+      "marginal_intensity": 68.8
     },
     {
       "hour": 17,
-      "marginal_intensity": 50.6
+      "marginal_intensity": 50.9
     },
     {
       "hour": 18,
-      "marginal_intensity": 50.6
+      "marginal_intensity": 50.3
     },
     {
       "hour": 19,
-      "marginal_intensity": 74.5
+      "marginal_intensity": 75.9
     },
     {
       "hour": 20,
-      "marginal_intensity": 107.0
+      "marginal_intensity": 110.9
     },
     {
       "hour": 21,
-      "marginal_intensity": 61.2
+      "marginal_intensity": 56.9
     },
     {
       "hour": 22,
@@ -139,7 +139,7 @@
       },
       {
         "hour": 3,
-        "quadrant": "mixed"
+        "quadrant": "cheap_but_dirty"
       },
       {
         "hour": 4,
@@ -163,7 +163,7 @@
       },
       {
         "hour": 9,
-        "quadrant": "mixed"
+        "quadrant": "cheap_but_dirty"
       },
       {
         "hour": 10,
@@ -187,7 +187,7 @@
       },
       {
         "hour": 15,
-        "quadrant": "cheap_but_dirty"
+        "quadrant": "mixed"
       },
       {
         "hour": 16,
@@ -223,12 +223,12 @@
       }
     ],
     "quadrant_counts": {
-      "mixed": 13,
-      "cheap_but_dirty": 3,
+      "mixed": 12,
+      "cheap_but_dirty": 4,
       "both_skip": 2,
       "clean_but_pricey": 6
     },
-    "divergence_pct": 37.5,
+    "divergence_pct": 41.7,
     "note": "divergence_pct is the share of hours where the cheapest and cleanest times of day point in opposite directions -- i.e. optimizing for cost alone would not have also optimized for carbon."
   },
   "hourly_avg": [
@@ -294,27 +294,27 @@
     },
     {
       "hour": 15,
-      "carbon_intensity": 270.8
+      "carbon_intensity": 268.0
     },
     {
       "hour": 16,
-      "carbon_intensity": 236.1
+      "carbon_intensity": 234.4
     },
     {
       "hour": 17,
-      "carbon_intensity": 162.5
+      "carbon_intensity": 160.7
     },
     {
       "hour": 18,
-      "carbon_intensity": 141.7
+      "carbon_intensity": 139.8
     },
     {
       "hour": 19,
-      "carbon_intensity": 135.0
+      "carbon_intensity": 133.2
     },
     {
       "hour": 20,
-      "carbon_intensity": 132.2
+      "carbon_intensity": 130.6
     },
     {
       "hour": 21,
