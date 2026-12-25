@@ -1,6 +1,6 @@
 {
   "region": "NYIS",
-  "analyzed_at": "2026-12-25T17:14:52.652944Z",
+  "analyzed_at": "2026-12-25T22:43:06.723049Z",
   "days_analyzed": 14,
   "verdict": "skip",
   "verdict_label": "Skip it",
@@ -14,15 +14,15 @@
   "max_intensity": 233.5,
   "pct_saved": 13.5,
   "kg_saved_yr": 236.6,
-  "current_hour": 17,
-  "current_intensity": 208.7,
-  "signal": "use_now",
-  "signal_label": "Good time to use power",
-  "current_marginal_intensity": 115.5,
+  "current_hour": 22,
+  "current_intensity": 230.6,
+  "signal": "wait",
+  "signal_label": "Wait if you can",
+  "current_marginal_intensity": 295.2,
   "next_clean_window": {
-    "hour": 18,
+    "hour": 7,
     "avg_intensity": 207.0,
-    "in_hours": 1
+    "in_hours": 9
   },
   "marginal_avg": [
     {
@@ -99,23 +99,23 @@
     },
     {
       "hour": 18,
-      "marginal_intensity": 105.3
+      "marginal_intensity": 110.6
     },
     {
       "hour": 19,
-      "marginal_intensity": 249.3
+      "marginal_intensity": 253.9
     },
     {
       "hour": 20,
-      "marginal_intensity": 340.6
+      "marginal_intensity": 351.2
     },
     {
       "hour": 21,
-      "marginal_intensity": 326.1
+      "marginal_intensity": 329.6
     },
     {
       "hour": 22,
-      "marginal_intensity": 288.0
+      "marginal_intensity": 295.2
     },
     {
       "hour": 23,
@@ -139,7 +139,7 @@
       },
       {
         "hour": 3,
-        "quadrant": "mixed"
+        "quadrant": "cheap_but_dirty"
       },
       {
         "hour": 4,
@@ -211,7 +211,7 @@
       },
       {
         "hour": 21,
-        "quadrant": "mixed"
+        "quadrant": "both_skip"
       },
       {
         "hour": 22,
@@ -223,12 +223,13 @@
       }
     ],
     "quadrant_counts": {
-      "cheap_but_dirty": 4,
-      "mixed": 13,
+      "cheap_but_dirty": 5,
+      "mixed": 11,
       "clean_but_pricey": 6,
-      "both_worth_it": 1
+      "both_worth_it": 1,
+      "both_skip": 1
     },
-    "divergence_pct": 41.7,
+    "divergence_pct": 45.8,
     "note": "divergence_pct is the share of hours where the cheapest and cleanest times of day point in opposite directions -- i.e. optimizing for cost alone would not have also optimized for carbon."
   },
   "hourly_avg": [
@@ -302,23 +303,23 @@
     },
     {
       "hour": 17,
-      "carbon_intensity": 208.7
+      "carbon_intensity": 206.4
     },
     {
       "hour": 18,
-      "carbon_intensity": 207.0
+      "carbon_intensity": 204.7
     },
     {
       "hour": 19,
-      "carbon_intensity": 209.1
+      "carbon_intensity": 206.9
     },
     {
       "hour": 20,
-      "carbon_intensity": 216.0
+      "carbon_intensity": 214.3
     },
     {
       "hour": 21,
-      "carbon_intensity": 224.6
+      "carbon_intensity": 223.4
     },
     {
       "hour": 22,
