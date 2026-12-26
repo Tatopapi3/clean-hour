@@ -1,28 +1,28 @@
 {
   "region": "NYIS",
-  "analyzed_at": "2026-12-26T02:54:17.374332Z",
+  "analyzed_at": "2026-12-26T09:34:21.864807Z",
   "days_analyzed": 14,
   "verdict": "skip",
   "verdict_label": "Skip it",
-  "verdict_reason": "Your grid only swings 13.5% daily \u2014 timing barely matters here. Your grid is already relatively flat.",
-  "daily_swing_pct": 13.5,
-  "cleanest_hour": 9,
+  "verdict_reason": "Your grid only swings 13.6% daily \u2014 timing barely matters here. Your grid is already relatively flat.",
+  "daily_swing_pct": 13.6,
+  "cleanest_hour": 8,
   "dirtiest_hour": 23,
-  "cleanest_window": "9am\u201312pm",
+  "cleanest_window": "8am\u201311am",
   "dirtiest_window": "11pm\u20132am",
-  "min_intensity": 201.9,
+  "min_intensity": 201.6,
   "max_intensity": 233.3,
-  "pct_saved": 13.5,
-  "kg_saved_yr": 235.1,
-  "current_hour": 2,
-  "current_intensity": 225.4,
-  "signal": "wait",
-  "signal_label": "Wait if you can",
-  "current_marginal_intensity": 58.5,
+  "pct_saved": 13.6,
+  "kg_saved_yr": 237.4,
+  "current_hour": 9,
+  "current_intensity": 201.9,
+  "signal": "use_now",
+  "signal_label": "Good time to use power",
+  "current_marginal_intensity": 80.6,
   "next_clean_window": {
-    "hour": 7,
-    "avg_intensity": 207.0,
-    "in_hours": 5
+    "hour": 10,
+    "avg_intensity": 203.1,
+    "in_hours": 1
   },
   "marginal_avg": [
     {
@@ -39,7 +39,7 @@
     },
     {
       "hour": 3,
-      "marginal_intensity": 59.2
+      "marginal_intensity": 63.5
     },
     {
       "hour": 4,
@@ -47,23 +47,23 @@
     },
     {
       "hour": 5,
-      "marginal_intensity": 78.4
+      "marginal_intensity": 56.3
     },
     {
       "hour": 6,
-      "marginal_intensity": 76.2
+      "marginal_intensity": 81.6
     },
     {
       "hour": 7,
-      "marginal_intensity": 49.9
+      "marginal_intensity": 53.7
     },
     {
       "hour": 8,
-      "marginal_intensity": 85.8
+      "marginal_intensity": 91.5
     },
     {
       "hour": 9,
-      "marginal_intensity": 76.3
+      "marginal_intensity": 80.6
     },
     {
       "hour": 10,
@@ -139,7 +139,7 @@
       },
       {
         "hour": 3,
-        "quadrant": "cheap_but_dirty"
+        "quadrant": "mixed"
       },
       {
         "hour": 4,
@@ -163,7 +163,7 @@
       },
       {
         "hour": 9,
-        "quadrant": "mixed"
+        "quadrant": "clean_but_pricey"
       },
       {
         "hour": 10,
@@ -171,7 +171,7 @@
       },
       {
         "hour": 11,
-        "quadrant": "both_worth_it"
+        "quadrant": "mixed"
       },
       {
         "hour": 12,
@@ -215,21 +215,19 @@
       },
       {
         "hour": 22,
-        "quadrant": "both_skip"
+        "quadrant": "mixed"
       },
       {
         "hour": 23,
-        "quadrant": "mixed"
+        "quadrant": "cheap_but_dirty"
       }
     ],
     "quadrant_counts": {
       "cheap_but_dirty": 5,
-      "mixed": 11,
-      "clean_but_pricey": 6,
-      "both_worth_it": 1,
-      "both_skip": 1
+      "mixed": 12,
+      "clean_but_pricey": 7
     },
-    "divergence_pct": 45.8,
+    "divergence_pct": 50.0,
     "note": "divergence_pct is the share of hours where the cheapest and cleanest times of day point in opposite directions -- i.e. optimizing for cost alone would not have also optimized for carbon."
   },
   "hourly_avg": [
@@ -243,31 +241,31 @@
     },
     {
       "hour": 2,
-      "carbon_intensity": 225.4
+      "carbon_intensity": 224.4
     },
     {
       "hour": 3,
-      "carbon_intensity": 223.4
+      "carbon_intensity": 222.4
     },
     {
       "hour": 4,
-      "carbon_intensity": 225.0
+      "carbon_intensity": 224.2
     },
     {
       "hour": 5,
-      "carbon_intensity": 221.9
+      "carbon_intensity": 221.1
     },
     {
       "hour": 6,
-      "carbon_intensity": 213.6
+      "carbon_intensity": 212.5
     },
     {
       "hour": 7,
-      "carbon_intensity": 207.0
+      "carbon_intensity": 205.5
     },
     {
       "hour": 8,
-      "carbon_intensity": 203.0
+      "carbon_intensity": 201.6
     },
     {
       "hour": 9,
