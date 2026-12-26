@@ -1,6 +1,6 @@
 {
   "region": "CAL",
-  "analyzed_at": "2026-12-25T22:43:06.678512Z",
+  "analyzed_at": "2026-12-26T02:54:17.327521Z",
   "days_analyzed": 14,
   "verdict": "worth_it",
   "verdict_label": "Worth it",
@@ -14,28 +14,28 @@
   "max_intensity": 274.0,
   "pct_saved": 52.4,
   "kg_saved_yr": 1076.0,
-  "current_hour": 22,
-  "current_intensity": 131.9,
-  "signal": "use_now",
-  "signal_label": "Good time to use power",
-  "current_marginal_intensity": 228.1,
+  "current_hour": 2,
+  "current_intensity": 269.9,
+  "signal": "moderate",
+  "signal_label": "Moderate \u2014 not ideal, not terrible",
+  "current_marginal_intensity": 271.7,
   "next_clean_window": {
-    "hour": 23,
-    "avg_intensity": 141.5,
-    "in_hours": 1
+    "hour": 16,
+    "avg_intensity": 235.2,
+    "in_hours": 14
   },
   "marginal_avg": [
     {
       "hour": 0,
-      "marginal_intensity": 312.6
+      "marginal_intensity": 312.8
     },
     {
       "hour": 1,
-      "marginal_intensity": 302.9
+      "marginal_intensity": 305.2
     },
     {
       "hour": 2,
-      "marginal_intensity": 272.6
+      "marginal_intensity": 271.7
     },
     {
       "hour": 3,
@@ -119,7 +119,7 @@
     },
     {
       "hour": 23,
-      "marginal_intensity": 318.4
+      "marginal_intensity": 320.7
     }
   ],
   "marginal_note": "Proxy method: weights fuels by their share of each hour's generation increase, not total mix. Approximates which source served incremental demand. Not a substitute for a true dispatch-order marginal model like WattTime's MOER.",
@@ -234,11 +234,11 @@
   "hourly_avg": [
     {
       "hour": 0,
-      "carbon_intensity": 182.8
+      "carbon_intensity": 184.8
     },
     {
       "hour": 1,
-      "carbon_intensity": 261.3
+      "carbon_intensity": 265.2
     },
     {
       "hour": 2,
@@ -322,11 +322,11 @@
     },
     {
       "hour": 22,
-      "carbon_intensity": 131.9
+      "carbon_intensity": 132.6
     },
     {
       "hour": 23,
-      "carbon_intensity": 141.5
+      "carbon_intensity": 142.7
     }
   ]
 }
