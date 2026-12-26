@@ -1,27 +1,27 @@
 {
   "region": "TEX",
-  "analyzed_at": "2026-12-26T16:10:54.290970Z",
+  "analyzed_at": "2026-12-26T20:47:18.198013Z",
   "days_analyzed": 14,
   "verdict": "worth_it",
   "verdict_label": "Worth it",
-  "verdict_reason": "Your grid swings 42.1% daily \u2014 charging at the cleanest hour instead of the dirtiest cuts roughly 34% of your charging emissions.",
-  "daily_swing_pct": 42.1,
-  "cleanest_hour": 19,
+  "verdict_reason": "Your grid swings 41.8% daily \u2014 charging at the cleanest hour instead of the dirtiest cuts roughly 33% of your charging emissions.",
+  "daily_swing_pct": 41.8,
+  "cleanest_hour": 20,
   "dirtiest_hour": 1,
-  "cleanest_window": "7pm\u201310pm",
+  "cleanest_window": "8pm\u201311pm",
   "dirtiest_window": "1am\u20134am",
-  "min_intensity": 203.2,
+  "min_intensity": 204.4,
   "max_intensity": 351.2,
-  "pct_saved": 42.1,
-  "kg_saved_yr": 1108.2,
-  "current_hour": 16,
-  "current_intensity": 223.0,
+  "pct_saved": 41.8,
+  "kg_saved_yr": 1099.2,
+  "current_hour": 20,
+  "current_intensity": 204.4,
   "signal": "use_now",
   "signal_label": "Good time to use power",
-  "current_marginal_intensity": 49.7,
+  "current_marginal_intensity": 200.7,
   "next_clean_window": {
-    "hour": 17,
-    "avg_intensity": 208.9,
+    "hour": 21,
+    "avg_intensity": 208.7,
     "in_hours": 1
   },
   "marginal_avg": [
@@ -95,19 +95,19 @@
     },
     {
       "hour": 17,
-      "marginal_intensity": 51.4
+      "marginal_intensity": 51.7
     },
     {
       "hour": 18,
-      "marginal_intensity": 98.3
+      "marginal_intensity": 102.7
     },
     {
       "hour": 19,
-      "marginal_intensity": 178.1
+      "marginal_intensity": 176.0
     },
     {
       "hour": 20,
-      "marginal_intensity": 189.0
+      "marginal_intensity": 200.7
     },
     {
       "hour": 21,
@@ -298,19 +298,19 @@
     },
     {
       "hour": 16,
-      "carbon_intensity": 223.0
+      "carbon_intensity": 224.6
     },
     {
       "hour": 17,
-      "carbon_intensity": 208.9
+      "carbon_intensity": 210.0
     },
     {
       "hour": 18,
-      "carbon_intensity": 204.1
+      "carbon_intensity": 205.5
     },
     {
       "hour": 19,
-      "carbon_intensity": 203.2
+      "carbon_intensity": 204.5
     },
     {
       "hour": 20,
