@@ -1,6 +1,6 @@
 {
   "region": "NYIS",
-  "analyzed_at": "2026-12-27T19:34:50.879312Z",
+  "analyzed_at": "2026-12-27T23:38:50.875775Z",
   "days_analyzed": 14,
   "verdict": "skip",
   "verdict_label": "Skip it",
@@ -14,15 +14,15 @@
   "max_intensity": 225.5,
   "pct_saved": 14.8,
   "kg_saved_yr": 249.4,
-  "current_hour": 19,
-  "current_intensity": 197.1,
-  "signal": "use_now",
-  "signal_label": "Good time to use power",
-  "current_marginal_intensity": 204.2,
+  "current_hour": 23,
+  "current_intensity": 225.5,
+  "signal": "wait",
+  "signal_label": "Wait if you can",
+  "current_marginal_intensity": 300.3,
   "next_clean_window": {
     "hour": 7,
     "avg_intensity": 196.1,
-    "in_hours": 12
+    "in_hours": 8
   },
   "marginal_avg": [
     {
@@ -107,19 +107,19 @@
     },
     {
       "hour": 20,
-      "marginal_intensity": 354.3
+      "marginal_intensity": 347.2
     },
     {
       "hour": 21,
-      "marginal_intensity": 329.0
+      "marginal_intensity": 321.3
     },
     {
       "hour": 22,
-      "marginal_intensity": 300.3
+      "marginal_intensity": 305.0
     },
     {
       "hour": 23,
-      "marginal_intensity": 298.2
+      "marginal_intensity": 300.3
     }
   ],
   "marginal_note": "Proxy method: weights fuels by their share of each hour's generation increase, not total mix. Approximates which source served incremental demand. Not a substitute for a true dispatch-order marginal model like WattTime's MOER.",
@@ -309,19 +309,19 @@
     },
     {
       "hour": 19,
-      "carbon_intensity": 197.1
+      "carbon_intensity": 196.2
     },
     {
       "hour": 20,
-      "carbon_intensity": 204.6
+      "carbon_intensity": 203.2
     },
     {
       "hour": 21,
-      "carbon_intensity": 214.6
+      "carbon_intensity": 213.5
     },
     {
       "hour": 22,
-      "carbon_intensity": 222.3
+      "carbon_intensity": 221.6
     },
     {
       "hour": 23,
