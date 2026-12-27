@@ -1,33 +1,33 @@
 {
   "region": "CAL",
-  "analyzed_at": "2026-12-26T20:47:18.174964Z",
+  "analyzed_at": "2026-12-27T00:29:44.489568Z",
   "days_analyzed": 14,
   "verdict": "worth_it",
   "verdict_label": "Worth it",
-  "verdict_reason": "Your grid swings 53.3% daily \u2014 charging at the cleanest hour instead of the dirtiest cuts roughly 43% of your charging emissions.",
-  "daily_swing_pct": 53.3,
+  "verdict_reason": "Your grid swings 52.9% daily \u2014 charging at the cleanest hour instead of the dirtiest cuts roughly 42% of your charging emissions.",
+  "daily_swing_pct": 52.9,
   "cleanest_hour": 21,
   "dirtiest_hour": 8,
   "cleanest_window": "9pm\u201312am",
   "dirtiest_window": "8am\u201311am",
-  "min_intensity": 129.0,
+  "min_intensity": 130.3,
   "max_intensity": 276.4,
-  "pct_saved": 53.3,
-  "kg_saved_yr": 1103.7,
-  "current_hour": 20,
-  "current_intensity": 131.2,
+  "pct_saved": 52.9,
+  "kg_saved_yr": 1094.0,
+  "current_hour": 0,
+  "current_intensity": 182.6,
   "signal": "use_now",
   "signal_label": "Good time to use power",
-  "current_marginal_intensity": 104.5,
+  "current_marginal_intensity": 311.9,
   "next_clean_window": {
-    "hour": 21,
-    "avg_intensity": 129.0,
-    "in_hours": 1
+    "hour": 16,
+    "avg_intensity": 235.3,
+    "in_hours": 16
   },
   "marginal_avg": [
     {
       "hour": 0,
-      "marginal_intensity": 312.6
+      "marginal_intensity": 311.9
     },
     {
       "hour": 1,
@@ -111,15 +111,15 @@
     },
     {
       "hour": 21,
-      "marginal_intensity": 74.6
+      "marginal_intensity": 76.7
     },
     {
       "hour": 22,
-      "marginal_intensity": 241.8
+      "marginal_intensity": 234.6
     },
     {
       "hour": 23,
-      "marginal_intensity": 320.2
+      "marginal_intensity": 321.4
     }
   ],
   "marginal_note": "Proxy method: weights fuels by their share of each hour's generation increase, not total mix. Approximates which source served incremental demand. Not a substitute for a true dispatch-order marginal model like WattTime's MOER.",
@@ -314,19 +314,19 @@
     },
     {
       "hour": 20,
-      "carbon_intensity": 131.2
+      "carbon_intensity": 132.4
     },
     {
       "hour": 21,
-      "carbon_intensity": 129.0
+      "carbon_intensity": 130.3
     },
     {
       "hour": 22,
-      "carbon_intensity": 131.4
+      "carbon_intensity": 132.5
     },
     {
       "hour": 23,
-      "carbon_intensity": 141.4
+      "carbon_intensity": 142.5
     }
   ]
 }
