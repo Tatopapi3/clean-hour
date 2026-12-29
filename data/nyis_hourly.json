@@ -1,153 +1,9 @@
 {
   "region": "NYIS",
-  "fetched_at": "2026-12-29T07:56:50.745219Z",
+  "fetched_at": "2026-12-29T16:23:23.720425Z",
   "days_back": 14,
-  "records": 310,
+  "records": 325,
   "data": [
-    {
-      "period": "2026-12-15T07",
-      "hour": 7,
-      "total_mwh": 12989.0,
-      "carbon_intensity": 198.4,
-      "fuel_mix": {
-        "COL": 0.0,
-        "NG": 5485.0,
-        "NUC": 3304.0,
-        "OIL": 0.0,
-        "OTH": 134.0,
-        "SUN": 0.0,
-        "WAT": 2309.0,
-        "WND": 1757.0
-      }
-    },
-    {
-      "period": "2026-12-15T08",
-      "hour": 8,
-      "total_mwh": 12566.0,
-      "carbon_intensity": 188.7,
-      "fuel_mix": {
-        "COL": 0.0,
-        "NG": 5031.0,
-        "NUC": 3291.0,
-        "OIL": 0.0,
-        "OTH": 130.0,
-        "SUN": 0.0,
-        "WAT": 2337.0,
-        "WND": 1777.0
-      }
-    },
-    {
-      "period": "2026-12-15T09",
-      "hour": 9,
-      "total_mwh": 12305.0,
-      "carbon_intensity": 186.7,
-      "fuel_mix": {
-        "COL": 0.0,
-        "NG": 4868.0,
-        "NUC": 3216.0,
-        "OIL": 0.0,
-        "OTH": 130.0,
-        "SUN": 0.0,
-        "WAT": 2294.0,
-        "WND": 1797.0
-      }
-    },
-    {
-      "period": "2026-12-15T10",
-      "hour": 10,
-      "total_mwh": 12378.0,
-      "carbon_intensity": 191.7,
-      "fuel_mix": {
-        "COL": 0.0,
-        "NG": 5038.0,
-        "NUC": 3228.0,
-        "OIL": 0.0,
-        "OTH": 131.0,
-        "SUN": 0.0,
-        "WAT": 2327.0,
-        "WND": 1654.0
-      }
-    },
-    {
-      "period": "2026-12-15T11",
-      "hour": 11,
-      "total_mwh": 12969.0,
-      "carbon_intensity": 193.6,
-      "fuel_mix": {
-        "COL": 0.0,
-        "NG": 5329.0,
-        "NUC": 3381.0,
-        "OIL": 0.0,
-        "OTH": 145.0,
-        "SUN": 0.0,
-        "WAT": 2458.0,
-        "WND": 1656.0
-      }
-    },
-    {
-      "period": "2026-12-15T12",
-      "hour": 12,
-      "total_mwh": 14512.0,
-      "carbon_intensity": 214.9,
-      "fuel_mix": {
-        "COL": 0.0,
-        "NG": 6677.0,
-        "NUC": 3373.0,
-        "OIL": 0.0,
-        "OTH": 158.0,
-        "SUN": 0.0,
-        "WAT": 2959.0,
-        "WND": 1345.0
-      }
-    },
-    {
-      "period": "2026-12-15T13",
-      "hour": 13,
-      "total_mwh": 16277.0,
-      "carbon_intensity": 232.3,
-      "fuel_mix": {
-        "COL": 0.0,
-        "NG": 8156.0,
-        "NUC": 3367.0,
-        "OIL": 0.0,
-        "OTH": 148.0,
-        "SUN": 0.0,
-        "WAT": 3459.0,
-        "WND": 1147.0
-      }
-    },
-    {
-      "period": "2026-12-15T14",
-      "hour": 14,
-      "total_mwh": 16441.0,
-      "carbon_intensity": 235.2,
-      "fuel_mix": {
-        "COL": 0.0,
-        "NG": 8353.0,
-        "NUC": 3371.0,
-        "OIL": 0.0,
-        "OTH": 137.0,
-        "SUN": 13.0,
-        "WAT": 3557.0,
-        "WND": 1010.0
-      }
-    },
-    {
-      "period": "2026-12-15T15",
-      "hour": 15,
-      "total_mwh": 16310.0,
-      "carbon_intensity": 242.2,
-      "fuel_mix": {
-        "COL": 0.0,
-        "NG": 8523.0,
-        "NUC": 3387.0,
-        "OIL": 0.0,
-        "OTH": 165.0,
-        "SUN": 52.0,
-        "WAT": 3351.0,
-        "WND": 832.0
-      }
-    },
     {
       "period": "2026-12-15T16",
       "hour": 16,
@@ -4962,6 +4818,390 @@
         "SUN": 0.0,
         "WAT": 3201.0,
         "WND": 253.0
+      }
+    },
+    {
+      "period": "2026-12-28T05",
+      "hour": 5,
+      "total_mwh": 13055.0,
+      "carbon_intensity": 234.0,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 6538.0,
+        "NUC": 3339.0,
+        "OIL": 0.0,
+        "OTH": 198.0,
+        "SUN": 0.0,
+        "WAT": 2719.0,
+        "WND": 261.0
+      }
+    },
+    {
+      "period": "2026-12-28T06",
+      "hour": 6,
+      "total_mwh": 12368.0,
+      "carbon_intensity": 231.2,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 6101.0,
+        "NUC": 3369.0,
+        "OIL": 0.0,
+        "OTH": 200.0,
+        "SUN": 0.0,
+        "WAT": 2375.0,
+        "WND": 323.0
+      }
+    },
+    {
+      "period": "2026-12-28T07",
+      "hour": 7,
+      "total_mwh": 11444.0,
+      "carbon_intensity": 217.3,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 5279.0,
+        "NUC": 3369.0,
+        "OIL": 0.0,
+        "OTH": 195.0,
+        "SUN": 0.0,
+        "WAT": 2286.0,
+        "WND": 315.0
+      }
+    },
+    {
+      "period": "2026-12-28T08",
+      "hour": 8,
+      "total_mwh": 11195.0,
+      "carbon_intensity": 211.0,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 4999.0,
+        "NUC": 3371.0,
+        "OIL": 0.0,
+        "OTH": 196.0,
+        "SUN": 0.0,
+        "WAT": 2225.0,
+        "WND": 404.0
+      }
+    },
+    {
+      "period": "2026-12-28T09",
+      "hour": 9,
+      "total_mwh": 11311.0,
+      "carbon_intensity": 208.6,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 4987.0,
+        "NUC": 3364.0,
+        "OIL": 0.0,
+        "OTH": 200.0,
+        "SUN": 0.0,
+        "WAT": 2238.0,
+        "WND": 522.0
+      }
+    },
+    {
+      "period": "2026-12-28T10",
+      "hour": 10,
+      "total_mwh": 11733.0,
+      "carbon_intensity": 207.8,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 5160.0,
+        "NUC": 3366.0,
+        "OIL": 0.0,
+        "OTH": 195.0,
+        "SUN": 0.0,
+        "WAT": 2294.0,
+        "WND": 718.0
+      }
+    },
+    {
+      "period": "2026-12-28T11",
+      "hour": 11,
+      "total_mwh": 12010.0,
+      "carbon_intensity": 203.2,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 5163.0,
+        "NUC": 3331.0,
+        "OIL": 0.0,
+        "OTH": 193.0,
+        "SUN": 0.0,
+        "WAT": 2448.0,
+        "WND": 875.0
+      }
+    },
+    {
+      "period": "2026-12-28T12",
+      "hour": 12,
+      "total_mwh": 12998.0,
+      "carbon_intensity": 202.4,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 5586.0,
+        "NUC": 3311.0,
+        "OIL": 0.0,
+        "OTH": 183.0,
+        "SUN": 0.0,
+        "WAT": 2856.0,
+        "WND": 1062.0
+      }
+    },
+    {
+      "period": "2026-12-28T13",
+      "hour": 13,
+      "total_mwh": 14136.0,
+      "carbon_intensity": 208.3,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 6270.0,
+        "NUC": 3319.0,
+        "OIL": 0.0,
+        "OTH": 192.0,
+        "SUN": 0.0,
+        "WAT": 3185.0,
+        "WND": 1170.0
+      }
+    },
+    {
+      "period": "2026-12-28T14",
+      "hour": 14,
+      "total_mwh": 14550.0,
+      "carbon_intensity": 217.5,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 6763.0,
+        "NUC": 3328.0,
+        "OIL": 0.0,
+        "OTH": 185.0,
+        "SUN": 23.0,
+        "WAT": 3093.0,
+        "WND": 1158.0
+      }
+    },
+    {
+      "period": "2026-12-28T15",
+      "hour": 15,
+      "total_mwh": 14894.0,
+      "carbon_intensity": 227.1,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 7247.0,
+        "NUC": 3354.0,
+        "OIL": 0.0,
+        "OTH": 179.0,
+        "SUN": 70.0,
+        "WAT": 2995.0,
+        "WND": 1049.0
+      }
+    },
+    {
+      "period": "2026-12-28T16",
+      "hour": 16,
+      "total_mwh": 15504.0,
+      "carbon_intensity": 234.6,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 7808.0,
+        "NUC": 3355.0,
+        "OIL": 0.0,
+        "OTH": 187.0,
+        "SUN": 101.0,
+        "WAT": 3081.0,
+        "WND": 972.0
+      }
+    },
+    {
+      "period": "2026-12-28T17",
+      "hour": 17,
+      "total_mwh": 16002.0,
+      "carbon_intensity": 239.4,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 8232.0,
+        "NUC": 3350.0,
+        "OIL": 0.0,
+        "OTH": 187.0,
+        "SUN": 150.0,
+        "WAT": 3129.0,
+        "WND": 954.0
+      }
+    },
+    {
+      "period": "2026-12-28T18",
+      "hour": 18,
+      "total_mwh": 16334.0,
+      "carbon_intensity": 239.0,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 8403.0,
+        "NUC": 3341.0,
+        "OIL": 0.0,
+        "OTH": 162.0,
+        "SUN": 196.0,
+        "WAT": 3180.0,
+        "WND": 1052.0
+      }
+    },
+    {
+      "period": "2026-12-28T19",
+      "hour": 19,
+      "total_mwh": 16480.0,
+      "carbon_intensity": 240.1,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 8528.0,
+        "NUC": 3351.0,
+        "OIL": 0.0,
+        "OTH": 161.0,
+        "SUN": 123.0,
+        "WAT": 3130.0,
+        "WND": 1187.0
+      }
+    },
+    {
+      "period": "2026-12-28T20",
+      "hour": 20,
+      "total_mwh": 16325.0,
+      "carbon_intensity": 237.3,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 8340.0,
+        "NUC": 3330.0,
+        "OIL": 0.0,
+        "OTH": 172.0,
+        "SUN": 91.0,
+        "WAT": 3251.0,
+        "WND": 1141.0
+      }
+    },
+    {
+      "period": "2026-12-28T21",
+      "hour": 21,
+      "total_mwh": 16555.0,
+      "carbon_intensity": 233.2,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 8309.0,
+        "NUC": 3324.0,
+        "OIL": 0.0,
+        "OTH": 172.0,
+        "SUN": 44.0,
+        "WAT": 3343.0,
+        "WND": 1363.0
+      }
+    },
+    {
+      "period": "2026-12-28T22",
+      "hour": 22,
+      "total_mwh": 17362.0,
+      "carbon_intensity": 235.9,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 8841.0,
+        "NUC": 3323.0,
+        "OIL": 0.0,
+        "OTH": 155.0,
+        "SUN": 3.0,
+        "WAT": 3440.0,
+        "WND": 1600.0
+      }
+    },
+    {
+      "period": "2026-12-28T23",
+      "hour": 23,
+      "total_mwh": 17378.0,
+      "carbon_intensity": 237.6,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 8898.0,
+        "NUC": 3315.0,
+        "OIL": 0.0,
+        "OTH": 180.0,
+        "SUN": 0.0,
+        "WAT": 3449.0,
+        "WND": 1536.0
+      }
+    },
+    {
+      "period": "2026-12-29T00",
+      "hour": 0,
+      "total_mwh": 17178.0,
+      "carbon_intensity": 239.2,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 8853.0,
+        "NUC": 3314.0,
+        "OIL": 0.0,
+        "OTH": 186.0,
+        "SUN": 0.0,
+        "WAT": 3347.0,
+        "WND": 1478.0
+      }
+    },
+    {
+      "period": "2026-12-29T01",
+      "hour": 1,
+      "total_mwh": 16799.0,
+      "carbon_intensity": 236.4,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 8552.0,
+        "NUC": 3316.0,
+        "OIL": 0.0,
+        "OTH": 176.0,
+        "SUN": 0.0,
+        "WAT": 3252.0,
+        "WND": 1503.0
+      }
+    },
+    {
+      "period": "2026-12-29T02",
+      "hour": 2,
+      "total_mwh": 16722.0,
+      "carbon_intensity": 235.9,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 8487.0,
+        "NUC": 3321.0,
+        "OIL": 0.0,
+        "OTH": 187.0,
+        "SUN": 0.0,
+        "WAT": 3247.0,
+        "WND": 1480.0
+      }
+    },
+    {
+      "period": "2026-12-29T03",
+      "hour": 3,
+      "total_mwh": 15546.0,
+      "carbon_intensity": 220.4,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 7342.0,
+        "NUC": 3328.0,
+        "OIL": 0.0,
+        "OTH": 181.0,
+        "SUN": 0.0,
+        "WAT": 3313.0,
+        "WND": 1382.0
+      }
+    },
+    {
+      "period": "2026-12-29T04",
+      "hour": 4,
+      "total_mwh": 14339.0,
+      "carbon_intensity": 213.2,
+      "fuel_mix": {
+        "COL": 0.0,
+        "NG": 6528.0,
+        "NUC": 3328.0,
+        "OIL": 0.0,
+        "OTH": 174.0,
+        "SUN": 0.0,
+        "WAT": 2888.0,
+        "WND": 1421.0
       }
     }
   ]
