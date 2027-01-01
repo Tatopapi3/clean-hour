@@ -1,6 +1,6 @@
 {
   "region": "TEX",
-  "analyzed_at": "2027-01-01T03:41:35.687787Z",
+  "analyzed_at": "2027-01-01T12:23:23.063678Z",
   "days_analyzed": 14,
   "verdict": "worth_it",
   "verdict_label": "Worth it",
@@ -10,36 +10,36 @@
   "dirtiest_hour": 1,
   "cleanest_window": "6pm\u20139pm",
   "dirtiest_window": "1am\u20134am",
-  "min_intensity": 199.9,
-  "max_intensity": 352.2,
+  "min_intensity": 199.1,
+  "max_intensity": 350.8,
   "pct_saved": 43.2,
-  "kg_saved_yr": 1140.4,
-  "current_hour": 3,
-  "current_intensity": 331.3,
+  "kg_saved_yr": 1135.9,
+  "current_hour": 12,
+  "current_intensity": 331.1,
   "signal": "wait",
   "signal_label": "Wait if you can",
-  "current_marginal_intensity": 163.6,
+  "current_marginal_intensity": 214.6,
   "next_clean_window": {
     "hour": 15,
-    "avg_intensity": 271.6,
-    "in_hours": 12
+    "avg_intensity": 271.1,
+    "in_hours": 3
   },
   "marginal_avg": [
     {
       "hour": 0,
-      "marginal_intensity": 297.3
+      "marginal_intensity": 290.7
     },
     {
       "hour": 1,
-      "marginal_intensity": 291.7
+      "marginal_intensity": 279.1
     },
     {
       "hour": 2,
-      "marginal_intensity": 137.5
+      "marginal_intensity": 128.4
     },
     {
       "hour": 3,
-      "marginal_intensity": 163.6
+      "marginal_intensity": 152.7
     },
     {
       "hour": 4,
@@ -47,11 +47,11 @@
     },
     {
       "hour": 5,
-      "marginal_intensity": 140.0
+      "marginal_intensity": 151.7
     },
     {
       "hour": 6,
-      "marginal_intensity": 194.0
+      "marginal_intensity": 169.9
     },
     {
       "hour": 7,
@@ -59,31 +59,31 @@
     },
     {
       "hour": 8,
-      "marginal_intensity": 259.6
+      "marginal_intensity": 255.4
     },
     {
       "hour": 9,
-      "marginal_intensity": 352.2
+      "marginal_intensity": 361.5
     },
     {
       "hour": 10,
-      "marginal_intensity": 238.7
+      "marginal_intensity": 243.1
     },
     {
       "hour": 11,
-      "marginal_intensity": 265.8
+      "marginal_intensity": 275.5
     },
     {
       "hour": 12,
-      "marginal_intensity": 220.9
+      "marginal_intensity": 214.6
     },
     {
       "hour": 13,
-      "marginal_intensity": 155.5
+      "marginal_intensity": 147.5
     },
     {
       "hour": 14,
-      "marginal_intensity": 131.8
+      "marginal_intensity": 126.1
     },
     {
       "hour": 15,
@@ -91,35 +91,35 @@
     },
     {
       "hour": 16,
-      "marginal_intensity": 49.7
+      "marginal_intensity": 49.5
     },
     {
       "hour": 17,
-      "marginal_intensity": 50.2
+      "marginal_intensity": 50.0
     },
     {
       "hour": 18,
-      "marginal_intensity": 69.4
+      "marginal_intensity": 64.9
     },
     {
       "hour": 19,
-      "marginal_intensity": 115.4
+      "marginal_intensity": 128.6
     },
     {
       "hour": 20,
-      "marginal_intensity": 204.8
+      "marginal_intensity": 206.7
     },
     {
       "hour": 21,
-      "marginal_intensity": 284.4
+      "marginal_intensity": 289.4
     },
     {
       "hour": 22,
-      "marginal_intensity": 289.9
+      "marginal_intensity": 297.3
     },
     {
       "hour": 23,
-      "marginal_intensity": 230.7
+      "marginal_intensity": 226.1
     }
   ],
   "marginal_note": "Proxy method: weights fuels by their share of each hour's generation increase, not total mix. Approximates which source served incremental demand. Not a substitute for a true dispatch-order marginal model like WattTime's MOER.",
@@ -139,7 +139,7 @@
       },
       {
         "hour": 3,
-        "quadrant": "both_skip"
+        "quadrant": "mixed"
       },
       {
         "hour": 4,
@@ -223,8 +223,7 @@
       }
     ],
     "quadrant_counts": {
-      "mixed": 13,
-      "both_skip": 1,
+      "mixed": 14,
       "cheap_but_dirty": 4,
       "both_worth_it": 2,
       "clean_but_pricey": 4
@@ -235,43 +234,43 @@
   "hourly_avg": [
     {
       "hour": 0,
-      "carbon_intensity": 346.1
+      "carbon_intensity": 345.9
     },
     {
       "hour": 1,
-      "carbon_intensity": 352.2
+      "carbon_intensity": 350.8
     },
     {
       "hour": 2,
-      "carbon_intensity": 340.8
+      "carbon_intensity": 337.3
     },
     {
       "hour": 3,
-      "carbon_intensity": 331.3
+      "carbon_intensity": 326.8
     },
     {
       "hour": 4,
-      "carbon_intensity": 323.8
+      "carbon_intensity": 319.5
     },
     {
       "hour": 5,
-      "carbon_intensity": 316.5
+      "carbon_intensity": 312.5
     },
     {
       "hour": 6,
-      "carbon_intensity": 316.4
+      "carbon_intensity": 311.6
     },
     {
       "hour": 7,
-      "carbon_intensity": 314.5
+      "carbon_intensity": 309.6
     },
     {
       "hour": 8,
-      "carbon_intensity": 316.0
+      "carbon_intensity": 315.1
     },
     {
       "hour": 9,
-      "carbon_intensity": 317.1
+      "carbon_intensity": 316.9
     },
     {
       "hour": 10,
@@ -279,55 +278,55 @@
     },
     {
       "hour": 11,
-      "carbon_intensity": 325.9
+      "carbon_intensity": 326.3
     },
     {
       "hour": 12,
-      "carbon_intensity": 331.8
+      "carbon_intensity": 331.1
     },
     {
       "hour": 13,
-      "carbon_intensity": 333.0
+      "carbon_intensity": 331.5
     },
     {
       "hour": 14,
-      "carbon_intensity": 327.6
+      "carbon_intensity": 326.3
     },
     {
       "hour": 15,
-      "carbon_intensity": 271.6
+      "carbon_intensity": 271.1
     },
     {
       "hour": 16,
-      "carbon_intensity": 213.4
+      "carbon_intensity": 212.2
     },
     {
       "hour": 17,
-      "carbon_intensity": 202.1
+      "carbon_intensity": 200.9
     },
     {
       "hour": 18,
-      "carbon_intensity": 199.9
+      "carbon_intensity": 199.1
     },
     {
       "hour": 19,
-      "carbon_intensity": 200.0
+      "carbon_intensity": 199.4
     },
     {
       "hour": 20,
-      "carbon_intensity": 201.4
+      "carbon_intensity": 200.8
     },
     {
       "hour": 21,
-      "carbon_intensity": 205.9
+      "carbon_intensity": 205.6
     },
     {
       "hour": 22,
-      "carbon_intensity": 214.2
+      "carbon_intensity": 214.0
     },
     {
       "hour": 23,
-      "carbon_intensity": 262.9
+      "carbon_intensity": 262.6
     }
   ]
 }
